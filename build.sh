@@ -2,11 +2,11 @@
 set -e
 
 (cd cdict/; dune build -p dfa,cdict,cdict-tool)
-cdict_tool () { cdict/_build/install/default/bin/cdict-tool "$@"; }
+cdict_tool=cdict/_build/install/default/bin/cdict-tool
 
-FORMAT_VERSION=$(cdict_tool format-version)
+FORMAT_VERSION=$($cdict_tool format-version)
 OUT_DIR="v$FORMAT_VERSION"
-mkdir -p "$OUT_DIR" "gen/v$FORMAT_VERSION"
+mkdir -p "$OUT_DIR" gen
 
 declare -A wordlists=()
 
@@ -34,13 +34,10 @@ add aosp-dictionaries/wordlists/main_*.combined
 # Language codes that are not supported by the Babel library
 remove mwl tcy bn2 el2 tr2 pms
 
-i=0
+{
 for wl_name in "${!wordlists[@]}"; do
-  i=$((i+1))
   wl="${wordlists[$wl_name]}"
   out="$OUT_DIR/$wl_name.dict"
-  printf "[%02d/%d] => %s\n" "$i" "${#wordlists[@]}" "$out"
-  if [[ -e $out ]]; then echo "(cached)"; continue; fi
   extra_args=()
   emoji_dict="aosp-dictionaries/wordlists/emoji_$wl_name.combined"
   if [[ -e $emoji_dict ]]; then
@@ -52,10 +49,28 @@ for wl_name in "${!wordlists[@]}"; do
       extra_args+=("emoji:$emoji_dict")
     fi
   fi
-  cdict_tool build --subst-file=substitutions.json -o "$out" "main:$wl" "${extra_args[@]}"
-  gzip -9 -n -c "$out" > "$out.gz"
-  sha256sum "$out" > "$out.sha256"
-  mv "$out.gz" "$out"
+  cat <<EOF
+$out.uncompressed: $wl
+	$cdict_tool build --subst-file=substitutions.json -o '\$@' 'main:\$<' ${extra_args[*]}
+$out: $out.uncompressed
+	gzip -9 -n -c '\$<' > '\$@'
+$out.sha256: $out.uncompressed
+	sha256sum '\$<' > '\$@'
+BUILD += $out $out.sha256
+
+EOF
 done
 
-python gen_dict_list.py "$OUT_DIR"
+cat <<EOF
+$OUT_DIR/substitutions.json: substitutions.json
+	cp '\$<' '\$@'
+
+$OUT_DIR/dictionaries.xml: \$(BUILD)
+	python gen_dict_list.py '$OUT_DIR' > '\$@'
+
+build: \$(BUILD) $OUT_DIR/substitutions.json $OUT_DIR/dictionaries.xml
+.PHONY: build
+EOF
+} > gen/build.Makefile
+
+make -f gen/build.Makefile -j 8 build

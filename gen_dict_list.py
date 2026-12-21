@@ -1,5 +1,5 @@
 import xml.etree.ElementTree as ET
-import sys, os, glob, re, shutil, base64
+import sys, os, glob, re, base64
 import babel # External dependency
 
 # This script generates into gen/vN:
@@ -67,9 +67,7 @@ def gen_dict_list_xml(dicts, checksums, output):
     ET.indent(root)
     output.write(ET.tostring(root, encoding="utf-8", xml_declaration=True).decode("UTF-8"))
 
-for v_dir in sys.argv[1:]:
-    dicts = list(scan_dicts(v_dir))
-    checksums = parse_checksums(v_dir)
-    with open(v_dir + "/dictionaries.xml", "w") as output:
-        gen_dict_list_xml(dicts, checksums, output)
-    shutil.copyfile("substitutions.json", v_dir + "/substitutions.json")
+v_dir = sys.argv[1]
+dicts = list(scan_dicts(v_dir))
+checksums = parse_checksums(v_dir)
+gen_dict_list_xml(dicts, checksums, sys.stdout)
