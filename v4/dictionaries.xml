@@ -1,0 +1,454 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <!-- Dictionaries are built and hosted at
+       https://github.com/Julow/Unexpected-Keyboard-dictionaries
+       Checksums are reproducible. -->
+  <string name="dict_name_af">Afrikaans</string>
+  <string name="dict_name_ar">العربية</string>
+  <string name="dict_name_as">অসমীয়া</string>
+  <string name="dict_name_az">Azərbaycan</string>
+  <string name="dict_name_be">Беларуская</string>
+  <string name="dict_name_bg">Български</string>
+  <string name="dict_name_bn">বাংলা</string>
+  <string name="dict_name_bs">Bosanski</string>
+  <string name="dict_name_ca">Català</string>
+  <string name="dict_name_ceb">Cebuano</string>
+  <string name="dict_name_cs">Čeština</string>
+  <string name="dict_name_da">Dansk</string>
+  <string name="dict_name_de">Deutsch</string>
+  <string name="dict_name_de_at">Deutsch (Österreich)</string>
+  <string name="dict_name_de_ch">Deutsch (Schweiz)</string>
+  <string name="dict_name_el">Ελληνικά</string>
+  <string name="dict_name_en_au">English (Australia)</string>
+  <string name="dict_name_en_ca">English (Canada)</string>
+  <string name="dict_name_en_gb">English (United Kingdom)</string>
+  <string name="dict_name_en_us">English (United States)</string>
+  <string name="dict_name_eo">Esperanto</string>
+  <string name="dict_name_es">Español</string>
+  <string name="dict_name_et">Eesti</string>
+  <string name="dict_name_eu">Euskara</string>
+  <string name="dict_name_fa_ir">فارسی (ایران)</string>
+  <string name="dict_name_fi">Suomi</string>
+  <string name="dict_name_fr">Français</string>
+  <string name="dict_name_ga">Gaeilge</string>
+  <string name="dict_name_gl">Galego</string>
+  <string name="dict_name_gom">कोंकणी (देवनागरी, भारत)</string>
+  <string name="dict_name_gu">ગુજરાતી</string>
+  <string name="dict_name_he">עברית</string>
+  <string name="dict_name_hi">हिन्दी</string>
+  <string name="dict_name_hi_zz">हिन्दी (भारत)</string>
+  <string name="dict_name_hr">Hrvatski</string>
+  <string name="dict_name_hu">Magyar</string>
+  <string name="dict_name_hy">Հայերեն</string>
+  <string name="dict_name_hy_east">Հայերեն</string>
+  <string name="dict_name_id">Indonesia</string>
+  <string name="dict_name_is">Íslenska</string>
+  <string name="dict_name_it">Italiano</string>
+  <string name="dict_name_iw">עברית (ישראל)</string>
+  <string name="dict_name_ka">ქართული</string>
+  <string name="dict_name_kab">Taqbaylit</string>
+  <string name="dict_name_kk">Қазақ Тілі</string>
+  <string name="dict_name_km">ខ្មែរ</string>
+  <string name="dict_name_kn">ಕನ್ನಡ</string>
+  <string name="dict_name_ks">کٲشُر</string>
+  <string name="dict_name_la">Latina</string>
+  <string name="dict_name_lb">Lëtzebuergesch</string>
+  <string name="dict_name_lt">Lietuvių</string>
+  <string name="dict_name_lv">Latviešu</string>
+  <string name="dict_name_mai">मैथिली</string>
+  <string name="dict_name_mg">Malagasy</string>
+  <string name="dict_name_mk">Македонски</string>
+  <string name="dict_name_ml">മലയാളം</string>
+  <string name="dict_name_mr">मराठी</string>
+  <string name="dict_name_nb">Norsk Bokmål</string>
+  <string name="dict_name_ne">नेपाली</string>
+  <string name="dict_name_nl">Nederlands</string>
+  <string name="dict_name_nn">Norsk Nynorsk</string>
+  <string name="dict_name_or">ଓଡ଼ିଆ</string>
+  <string name="dict_name_pa">ਪੰਜਾਬੀ</string>
+  <string name="dict_name_pl">Polski</string>
+  <string name="dict_name_pt_br">Português (Brasil)</string>
+  <string name="dict_name_pt_pt">Português (Portugal)</string>
+  <string name="dict_name_ro">Română</string>
+  <string name="dict_name_ru">Русский</string>
+  <string name="dict_name_sa">संस्कृत भाषा</string>
+  <string name="dict_name_sat">ᱥᱟᱱᱛᱟᱲᱤ</string>
+  <string name="dict_name_sc">Sardu</string>
+  <string name="dict_name_sd">سنڌي</string>
+  <string name="dict_name_sk">Slovenčina</string>
+  <string name="dict_name_sl">Slovenščina</string>
+  <string name="dict_name_sr">Српски</string>
+  <string name="dict_name_sr_zz">Српски (Ћирилица, Србија)</string>
+  <string name="dict_name_sv">Svenska</string>
+  <string name="dict_name_ta">தமிழ்</string>
+  <string name="dict_name_te">తెలుగు</string>
+  <string name="dict_name_th">ไทย</string>
+  <string name="dict_name_tl">Filipino (Pilipinas)</string>
+  <string name="dict_name_tok">Toki Pona</string>
+  <string name="dict_name_tr">Türkçe</string>
+  <string name="dict_name_uk">Українська</string>
+  <string name="dict_name_ur">اردو</string>
+  <string name="dict_name_vi">Tiếng Việt</string>
+  <string name="dict_name_zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</string>
+  <string name="dict_name_zgh_zz">ⵜⴰⵎⴰⵣⵉⵖⵜ (ⵍⵎⵖⵔⵉⴱ)</string>
+  <string-array name="dictionaries_locale">
+    <item>af</item>
+    <item>ar</item>
+    <item>as</item>
+    <item>az</item>
+    <item>be</item>
+    <item>bg</item>
+    <item>bn</item>
+    <item>bs</item>
+    <item>ca</item>
+    <item>ceb</item>
+    <item>cs</item>
+    <item>da</item>
+    <item>de</item>
+    <item>de_AT</item>
+    <item>de_CH</item>
+    <item>el</item>
+    <item>en_AU</item>
+    <item>en_CA</item>
+    <item>en_GB</item>
+    <item>en_US</item>
+    <item>eo</item>
+    <item>es</item>
+    <item>et</item>
+    <item>eu</item>
+    <item>fa_IR</item>
+    <item>fi</item>
+    <item>fr</item>
+    <item>ga</item>
+    <item>gl</item>
+    <item>gom</item>
+    <item>gu</item>
+    <item>he</item>
+    <item>hi</item>
+    <item>hi_ZZ</item>
+    <item>hr</item>
+    <item>hu</item>
+    <item>hy</item>
+    <item>hy_east</item>
+    <item>id</item>
+    <item>is</item>
+    <item>it</item>
+    <item>iw</item>
+    <item>ka</item>
+    <item>kab</item>
+    <item>kk</item>
+    <item>km</item>
+    <item>kn</item>
+    <item>ks</item>
+    <item>la</item>
+    <item>lb</item>
+    <item>lt</item>
+    <item>lv</item>
+    <item>mai</item>
+    <item>mg</item>
+    <item>mk</item>
+    <item>ml</item>
+    <item>mr</item>
+    <item>nb</item>
+    <item>ne</item>
+    <item>nl</item>
+    <item>nn</item>
+    <item>or</item>
+    <item>pa</item>
+    <item>pl</item>
+    <item>pt_BR</item>
+    <item>pt_PT</item>
+    <item>ro</item>
+    <item>ru</item>
+    <item>sa</item>
+    <item>sat</item>
+    <item>sc</item>
+    <item>sd</item>
+    <item>sk</item>
+    <item>sl</item>
+    <item>sr</item>
+    <item>sr_ZZ</item>
+    <item>sv</item>
+    <item>ta</item>
+    <item>te</item>
+    <item>th</item>
+    <item>tl</item>
+    <item>tok</item>
+    <item>tr</item>
+    <item>uk</item>
+    <item>ur</item>
+    <item>vi</item>
+    <item>zgh</item>
+    <item>zgh_ZZ</item>
+  </string-array>
+  <string-array name="dictionaries_name">
+    <item>@string/dict_name_af</item>
+    <item>@string/dict_name_ar</item>
+    <item>@string/dict_name_as</item>
+    <item>@string/dict_name_az</item>
+    <item>@string/dict_name_be</item>
+    <item>@string/dict_name_bg</item>
+    <item>@string/dict_name_bn</item>
+    <item>@string/dict_name_bs</item>
+    <item>@string/dict_name_ca</item>
+    <item>@string/dict_name_ceb</item>
+    <item>@string/dict_name_cs</item>
+    <item>@string/dict_name_da</item>
+    <item>@string/dict_name_de</item>
+    <item>@string/dict_name_de_at</item>
+    <item>@string/dict_name_de_ch</item>
+    <item>@string/dict_name_el</item>
+    <item>@string/dict_name_en_au</item>
+    <item>@string/dict_name_en_ca</item>
+    <item>@string/dict_name_en_gb</item>
+    <item>@string/dict_name_en_us</item>
+    <item>@string/dict_name_eo</item>
+    <item>@string/dict_name_es</item>
+    <item>@string/dict_name_et</item>
+    <item>@string/dict_name_eu</item>
+    <item>@string/dict_name_fa_ir</item>
+    <item>@string/dict_name_fi</item>
+    <item>@string/dict_name_fr</item>
+    <item>@string/dict_name_ga</item>
+    <item>@string/dict_name_gl</item>
+    <item>@string/dict_name_gom</item>
+    <item>@string/dict_name_gu</item>
+    <item>@string/dict_name_he</item>
+    <item>@string/dict_name_hi</item>
+    <item>@string/dict_name_hi_zz</item>
+    <item>@string/dict_name_hr</item>
+    <item>@string/dict_name_hu</item>
+    <item>@string/dict_name_hy</item>
+    <item>@string/dict_name_hy_east</item>
+    <item>@string/dict_name_id</item>
+    <item>@string/dict_name_is</item>
+    <item>@string/dict_name_it</item>
+    <item>@string/dict_name_iw</item>
+    <item>@string/dict_name_ka</item>
+    <item>@string/dict_name_kab</item>
+    <item>@string/dict_name_kk</item>
+    <item>@string/dict_name_km</item>
+    <item>@string/dict_name_kn</item>
+    <item>@string/dict_name_ks</item>
+    <item>@string/dict_name_la</item>
+    <item>@string/dict_name_lb</item>
+    <item>@string/dict_name_lt</item>
+    <item>@string/dict_name_lv</item>
+    <item>@string/dict_name_mai</item>
+    <item>@string/dict_name_mg</item>
+    <item>@string/dict_name_mk</item>
+    <item>@string/dict_name_ml</item>
+    <item>@string/dict_name_mr</item>
+    <item>@string/dict_name_nb</item>
+    <item>@string/dict_name_ne</item>
+    <item>@string/dict_name_nl</item>
+    <item>@string/dict_name_nn</item>
+    <item>@string/dict_name_or</item>
+    <item>@string/dict_name_pa</item>
+    <item>@string/dict_name_pl</item>
+    <item>@string/dict_name_pt_br</item>
+    <item>@string/dict_name_pt_pt</item>
+    <item>@string/dict_name_ro</item>
+    <item>@string/dict_name_ru</item>
+    <item>@string/dict_name_sa</item>
+    <item>@string/dict_name_sat</item>
+    <item>@string/dict_name_sc</item>
+    <item>@string/dict_name_sd</item>
+    <item>@string/dict_name_sk</item>
+    <item>@string/dict_name_sl</item>
+    <item>@string/dict_name_sr</item>
+    <item>@string/dict_name_sr_zz</item>
+    <item>@string/dict_name_sv</item>
+    <item>@string/dict_name_ta</item>
+    <item>@string/dict_name_te</item>
+    <item>@string/dict_name_th</item>
+    <item>@string/dict_name_tl</item>
+    <item>@string/dict_name_tok</item>
+    <item>@string/dict_name_tr</item>
+    <item>@string/dict_name_uk</item>
+    <item>@string/dict_name_ur</item>
+    <item>@string/dict_name_vi</item>
+    <item>@string/dict_name_zgh</item>
+    <item>@string/dict_name_zgh_zz</item>
+  </string-array>
+  <integer-array name="dictionaries_size">
+    <item>1368594</item>
+    <item>1068622</item>
+    <item>267603</item>
+    <item>350713</item>
+    <item>11167343</item>
+    <item>2263136</item>
+    <item>492514</item>
+    <item>858331</item>
+    <item>390785</item>
+    <item>212443</item>
+    <item>1561298</item>
+    <item>1464938</item>
+    <item>2175482</item>
+    <item>14546939</item>
+    <item>2185663</item>
+    <item>2224716</item>
+    <item>923815</item>
+    <item>1033079</item>
+    <item>923632</item>
+    <item>954971</item>
+    <item>156657</item>
+    <item>1084302</item>
+    <item>4784220</item>
+    <item>399811</item>
+    <item>8510834</item>
+    <item>1556525</item>
+    <item>1555683</item>
+    <item>9287679</item>
+    <item>346372</item>
+    <item>479323</item>
+    <item>454993</item>
+    <item>309433</item>
+    <item>436811</item>
+    <item>1138717</item>
+    <item>1235507</item>
+    <item>722212</item>
+    <item>816527</item>
+    <item>391220</item>
+    <item>808757</item>
+    <item>2257470</item>
+    <item>831525</item>
+    <item>293226</item>
+    <item>438187</item>
+    <item>744439</item>
+    <item>6732640</item>
+    <item>229553</item>
+    <item>248423</item>
+    <item>35378</item>
+    <item>588831</item>
+    <item>704158</item>
+    <item>1564979</item>
+    <item>1987690</item>
+    <item>414107</item>
+    <item>50095</item>
+    <item>2385545</item>
+    <item>302365</item>
+    <item>460209</item>
+    <item>1020870</item>
+    <item>2390705</item>
+    <item>1007468</item>
+    <item>9250479</item>
+    <item>312421</item>
+    <item>90757</item>
+    <item>1421627</item>
+    <item>1083439</item>
+    <item>1764836</item>
+    <item>1991712</item>
+    <item>2103648</item>
+    <item>558034</item>
+    <item>273563</item>
+    <item>356910</item>
+    <item>520712</item>
+    <item>10173367</item>
+    <item>339133</item>
+    <item>1655744</item>
+    <item>1196358</item>
+    <item>1525236</item>
+    <item>259838</item>
+    <item>264088</item>
+    <item>556916</item>
+    <item>62033</item>
+    <item>1373</item>
+    <item>1452862</item>
+    <item>7706652</item>
+    <item>567220</item>
+    <item>129876</item>
+    <item>563697</item>
+    <item>1133363</item>
+  </integer-array>
+  <string-array name="dictionaries_sha256">
+    <item>z+XVyjp6pQ0IN4361WjCUgfqkOelonitNgziCsUIAIY=</item>
+    <item>hipfjWaXY4TPb9roVGszbjQMqVW+C5BJHrUV8ZcvjL8=</item>
+    <item>6ajlndYiOR0Tb/lsMGA26mpPIvSsgTtog2qNPAHFxQ8=</item>
+    <item>r60bBvO/QxZFSxfGaTTp68FJKxQ4x+xc5sagMuswQDw=</item>
+    <item>88a+eDt+x/ncSjO43L+L2EwzgJpt/A85ELQFLIaCTwk=</item>
+    <item>440zECpwZ5gTalAK/NwDMxOMRzkiCm2WiuW9ZV0X1Pc=</item>
+    <item>as6cXXSpkdGT/z7j33m3fhWdPoio4IdhJSd0VTm+bOY=</item>
+    <item>XvlWplG/HthBbMoLWCEMorqPDh+JAU8LwC5n2qEWMN8=</item>
+    <item>zTNjBigGArQ4MBv+Bzv+qXaZl6tbw6hwN66fy7lR0eM=</item>
+    <item>lXqx1hQqUBEVgpM7He6u4OaTsPM3OEM86Nf9jg94YHE=</item>
+    <item>Ru9gb+JkCYs8VMHiKqFqkWMJDzKoIld3LjIHCHkFosM=</item>
+    <item>zZApK7L+CCmC/im9O8nBXii9/rQSZOQH1f1524zvghs=</item>
+    <item>WvftzATnAvMr5bX3SkmWQ1LxY4/Tiemog2IBrMlg20Y=</item>
+    <item>sLFZickdbtopXW8rwBA/YkB9opjQB4SslSlusqPOl4M=</item>
+    <item>1M4LW/XYWtFVvKtdnktH+eJUs/po6Y46yeQsoRDVqcw=</item>
+    <item>gSTY1N6edmA7vR72sq1a6klf4855XD7Cdbry2i+h1lU=</item>
+    <item>J7ToQAOUBKLgbkR9NUtTcq16SBKoKr4yMZQtqsSOcRU=</item>
+    <item>ibeC2vUodraWBHwEG8ImDcQne4iqwhV4n5ARgPX0GK4=</item>
+    <item>lioQA6ildmcnk3dDmvu3lPApH/81NK7r05RVdK3EXds=</item>
+    <item>YvO1n8ZyXT0AGQ08tv3KBInPCYxpCWF4mrk/76T9Xy8=</item>
+    <item>uXDbqJMzW8el7v2QZGDuhmBHiAtEANCpguQD09GczYg=</item>
+    <item>MsyBgPbEFpwbvEBb5HKvCOqaPbiepKkPiGXl6xriEJs=</item>
+    <item>6sHcHjzKnL8vOIn2nrK2YlTc80u5OSvn+NuCx9ntST8=</item>
+    <item>NqrbnkWrHxZtLf1C/6lQEVhjgFeUu/pK3mPWGBTc8Os=</item>
+    <item>gjUTlBeZ1M8Kb3zOmFmxAXb4uz4E/kDKbYRyrPcrRiU=</item>
+    <item>o2APLt3yT2Y7Z5CnnkFMUmSeO6oUKU+JDWOkrX5IHck=</item>
+    <item>YDyVR/k1IpIJIl9N3NGL4U5V+OSbQ4hD8fsieYc3v0A=</item>
+    <item>nQqK7hiB993USYBnYOGa3dV7M2NoCetyeVMRj2Diduk=</item>
+    <item>TkUq8AA2082Nh6DwT7+Ap7gUfPgDmZ+/7wZpr10gW70=</item>
+    <item>11IvLwvNkSRfbEpTxrFRir7JRHmL60Pw8rn9dLc/JWM=</item>
+    <item>Pvf7VG/DroLtcgNkTBeogFdUJJL6XWbqMKjLCpA3S04=</item>
+    <item>J/nWq8oR8BnMJOuJ+4Z5TSC7PI8h4/9i+wEmU9lT6gM=</item>
+    <item>qOq3cdw28rM8dXKYoSWPAaJL8QYdep2ife7BwPE7hC4=</item>
+    <item>kmr/6G2NduUShWD2PUi2Mq3ffpvu9t1hKW5eO0jspbI=</item>
+    <item>6wQo/7kRn2w3yyIPQZ/IQGEnE4QW4teLgmxfREUoFUU=</item>
+    <item>CCIcud7PK0P6cDZkF3PMSGwG49D8+dPBYSzmomztcjs=</item>
+    <item>9kXXr6A7wsG1i4WAwMTBVHB+BVaVHO97tacQidLpCfY=</item>
+    <item>bFxbqo5YrlHjhYMkdvHFpPCdFAqE/bccKrXPl36Zd1Y=</item>
+    <item>e/wkUDNrFq/29DxopOMm6dnj7wbHwNzt2UnrN2r4z8E=</item>
+    <item>UsdmawstLmun745cgD3TjTZInJLwaCrl6oL1QVu7Woo=</item>
+    <item>3LWTs3YaKhiX1QWGYiBnMr6ZKZMRf33eEjvTzSB7Mio=</item>
+    <item>Fp3y+Gd8ndrJHK2SFxmBI6dSozTd2js9rG58eOW5h1s=</item>
+    <item>pjd16Eeg5fX4ZJNDb+3k+o4YB4ml35GWNwaJfYSRQV8=</item>
+    <item>VllXfFYgrAe9iNujS+7tr1TDIUskIxZo464NgmHoq3A=</item>
+    <item>wXVULzaybSrgDcnYsLAjJyBbIEG5BWbkRrdip4B5h4Y=</item>
+    <item>5M+C/jTYrdgsq9aNs/yqIK+sPg5N24hNkvQwi2wwP7I=</item>
+    <item>wBVpNmPtn2o15KDMc6lOiIcRYZIY+Uy4hffULY2RNB4=</item>
+    <item>gfdkW2KqskSzgpi+8YhyFg6gXkOTtc01XaET6ctXBRA=</item>
+    <item>+cqt5vAL8eJEpvv1JoKdYnwx37h/NcVrr7A/XnVlNtk=</item>
+    <item>68KIf1zAv1W1IGn6Rx71ZUsHkKxPVT5n9F+1GYy1bTI=</item>
+    <item>jgY5OiYuBY/WQoBmPpzrm2CaDS9shbfFeLGsKFRS6VA=</item>
+    <item>BLlzxHYlSK37rYpWpVAGLJ8KqmHqHewjSL+0r4HvIQ4=</item>
+    <item>x80ti2JT3t34rcSjINSsm7Zp0/827g2hJJAGCksJPPs=</item>
+    <item>DKKworCTEpHQgK2DuCloa5f2z4qIQHiFfEWUXyIkmOU=</item>
+    <item>3uDXv5bY3KNn32M+xyRm5LtyJ0S1VM08hULV4V4JoIs=</item>
+    <item>Bdhz0DqSEu+Y4IKDmyT6CDxJ7QSW7X2vduqPQUxQY3M=</item>
+    <item>DXjbd/3Lcy/Wj5W0OfNOGMwbv53Q9xdyZyz01CG57+w=</item>
+    <item>sFoqHDRAho82DtfmLvwkPttdZ0G73mXr0g9QrRwtkWg=</item>
+    <item>LITNSj/bD1qqbyN/98RZMDEgqTF9zAsFvksgG2ChLSo=</item>
+    <item>U67SULH934EO65oV2+vpuNPqUAjH+vVVBzRmQSyrPzY=</item>
+    <item>J7OLTVnkTO0mVUdOPNImxRQLtHg70v/UmuUXgVSODzQ=</item>
+    <item>K8sqSgQ2UxkeTg85Ai9ovgV7jXijGz10Jxb/daVM+pQ=</item>
+    <item>rIL4wOgTUET1YEYV6dRtRNNdtirX067ydBza4UmdWYY=</item>
+    <item>3DDcA4DzgxNwQXU7tcNaagDoqWYfsSBd0PVSuToD9HQ=</item>
+    <item>18tu3z70T5Y34GSYQsKOUsOJkp8HVVfhPyTrtwRKW6M=</item>
+    <item>sGABmP4yYFfWFrgydHVsGMWdE8wUR3Ww7muhBS5pWJs=</item>
+    <item>1lNFePyUyN3PUlsFH0WUIiOu1SYgsfq2SDzI0GukvH4=</item>
+    <item>lXShXeHzDUdQxFY5VRxQaSMqpanLpy/7UfB3iCNjUxU=</item>
+    <item>6p4VCHFL0gn17cP8FMOLwGCXldN9IGJUmSZ/nvbm4sM=</item>
+    <item>0ogklXEBAFk3PmWb7FWPVUXNrHR1bjZu0S6uOpWlPq4=</item>
+    <item>rGLtzBSKOapH1u6zEmT3zPCcffV9hDXH/199rjMCOhc=</item>
+    <item>7XJ54hJXPVZMB9tSTerLY6RXZ9iwy0z/uAzMQxocoJA=</item>
+    <item>b68EbFfxtWn+A8L0VHoWqMaHvzAJAaczeMv8+vZUhbE=</item>
+    <item>0j0phu1Wnk/LEYagM4CfaLyQJSrahMy5mr29Ebum1SQ=</item>
+    <item>Ls7f/4Mn+GDZmN1jfNbQyo1zi6cXGlPe6n4+R78xkxU=</item>
+    <item>eLetNY3yUqy0wM9UfU+/pJ6FYhInnM8o61o8LeFA2u0=</item>
+    <item>EUbV7X6YU+KWC1LR1U2wHUadXIypathFNl/f67dQbS4=</item>
+    <item>hYKxHYqiJzLAmtNWMrDwletoY3cGTIhA/ly7BFVucPA=</item>
+    <item>3lgXxtxZEug72PyeTaX9cR5d/78SdJAluTPu6iTO3qI=</item>
+    <item>HJwdQNvUP4jMBHq8oHfwDvojdfRVcy183amHuR8qWC0=</item>
+    <item>coTBb1FFNRoJ9ISj+RCGfb+iw1oVNAsGKJOLkv1oNPI=</item>
+    <item>PuYlQzsUZeVbwjZToQ0KJKKqBrvuTf5txMq6XqJfq94=</item>
+    <item>/i9vbRnmHslZBbJoFfwfDFiV+FlU+7Q1BRNhuWp/NzQ=</item>
+    <item>no2yR0hc75wqXS/Oyiggmg8KhBbR0HsmBKlVthpdQCM=</item>
+    <item>sS2uNsk8Kvxji9JflFpvagMRmGYGVsnc99atLrL0SUo=</item>
+    <item>KgvNOr42Nq8GcbHA3oiBOK2EQPeQeOdjadOVMbyCK0A=</item>
+    <item>QXU/NNB77PNrT74DJHE861f6DzBJmbtiOtHZizKwuBI=</item>
+    <item>zF7RcyAYXSg4ZuE8v+p+vRLfcNY4aLTacIZ9fge6q5o=</item>
+  </string-array>
+</resources>
