@@ -1,0 +1,37 @@
+name: Build Medical Dictionary
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install OCaml and Dune
+        uses: ocaml/setup-ocaml@v3
+        with:
+          ocaml-compiler: 5.1.1
+
+      - name: Install Python Babel
+        run: pip install babel
+
+      - name: Add Medical Words to English Dictionary
+        run: |
+          curl -sL "https://githubusercontent.com" -o med.txt
+          awk '{print " word=" tolower($0) ",f=150"}' med.txt >> aosp-dictionaries/wordlists/main_en_US.combined
+          rm -rf aosp-dictionaries/wordlists_experimental/main_*.combined
+          find aosp-dictionaries/wordlists/ -name "main_*.combined" ! -name "main_en_US.combined" -delete
+
+      - name: Build Dictionary
+        run: bash build.sh
+
+      - name: Upload Built Dictionary
+        uses: actions/upload-artifact@v4
+        with:
+          name: medical-dict
+          path: |
+            v*/en_US.dict
+            v*/dictionaries.xml
